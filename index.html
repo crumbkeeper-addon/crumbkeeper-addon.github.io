@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crumbkeeper Pro: notify me</title>
+<meta name="description" content="Crumbkeeper Pro will sync your keep list and settings across computers.">
+<!-- WHY: no cookies, no forms, no third-party fonts. The only outside request is GoatCounter's cookie-free counter (RUNBOOK: Pro rate = visits / AMO daily users). -->
+<style>
+  :root { color-scheme: light dark; --accent: #b5651d; }
+  body { font: 17px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; max-width: 40rem; margin: 3rem auto; padding: 0 1.25rem; }
+  h1 { font-size: 1.7rem; margin-bottom: .25rem; }
+  .sub { opacity: .75; margin-top: 0; }
+  ul { padding-left: 1.2rem; }
+  .box { border: 1px solid color-mix(in srgb, currentColor 20%, transparent); border-radius: 10px; padding: 1rem 1.25rem; margin: 1.5rem 0; }
+  button { font: inherit; background: var(--accent); color: #fff; border: 0; border-radius: 8px; padding: .6rem 1.1rem; cursor: pointer; }
+  #thanks { display: none; font-weight: 600; }
+  footer { margin-top: 3rem; font-size: .85rem; opacity: .65; }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+<h1>Crumbkeeper Pro</h1>
+<p class="sub">Coming later. Crumbkeeper itself stays free.</p>
+
+<div class="box">
+  <p><strong>What Pro will add</strong></p>
+  <ul>
+    <li><strong>Settings sync across computers:</strong> your keep list, "keep until restart" sites and cleaning options follow you to every Firefox you use.</li>
+    <li>No need to export and import files by hand when you set up a new computer.</li>
+  </ul>
+</div>
+
+<div class="box">
+  <p><strong>How you will hear about it</strong></p>
+  <p>You do not need to sign up. When Pro is ready, Crumbkeeper will say so in its toolbar popup, so every user finds out. We collect no email addresses and no personal data.</p>
+  <p>Tell us you want it, so we know whether to build it:</p>
+  <button id="want" type="button" data-goatcounter-click="pro-want" data-goatcounter-title="I want Crumbkeeper Pro">I want Pro</button>
+  <p id="thanks">Thanks, counted. You will see the news in the Crumbkeeper popup.</p>
+</div>
+
+<footer>
+  Crumbkeeper is a free Firefox add-on that deletes a site's cookies and data when you close its last tab.
+  <a href="https://addons.mozilla.org/firefox/addon/crumbkeeper/">Get it on Firefox Add-ons</a>.
+  This page sets no cookies and counts visits anonymously with GoatCounter.
+</footer>
+
+<script>
+  document.getElementById("want").addEventListener("click", function () {
+    this.disabled = true;
+    document.getElementById("thanks").style.display = "block";
+  });
+</script>
+<script data-goatcounter="https://crumbkeeper.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
